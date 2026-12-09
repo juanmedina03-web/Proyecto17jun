@@ -1,0 +1,1546 @@
+*
+body {
+  font-family: sans-serif;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 24px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-1 { background: #4f46e5; color: #fff; }  /* cambia colores aquí */
+.btn-2 { background: #10b981; color: #fff; }
+.btn-3 { background: transparent; border: 2px solid #333; }
+.btn-4 { background: #f59e00; color: #fff; }
+
+.btn:hover {
+  opacity: .85;
+  transform: translateY(-2px);
+}
+
+.btn {
+  padding: 12px 24px;
+  border: 2px solid transparent;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border-color: #1565C0;
+}
+.btn-secondary {
+  background-color: #D1D5DB;
+  color: #111827;
+  border-color: #D1D5DB;
+}
+
+.btn-success {
+  background-color: #16703C;
+  color: #FFFFFF;
+  border-color: #16703C;
+
+
+}
+.btn-danger {
+  background-color: #B91C1C;
+  color: #FFFFFF;
+  border-color: #B91C1C;
+}
+.btn-warning {
+  background-color: #FACC15;
+  color: #111827;
+  border-color: #FACC15;
+}
+
+.btn-info {
+  background-color: #67E8f9;
+  color: #111827;
+  border-color: #67E8f9;
+}
+
+.btn-dark {
+  background-color: #1f2937;
+  color: #ffffff;
+  border-color: #1f2937;
+}
+
+.btn-light {
+  background-color: #F9FAFB;
+  color: #111827;
+  border-color: #6B7280;
+}
+.btn-text {
+  background-color: transparent;
+  color: #1565C0;
+  border-color: transparent;
+}
+.btn-custom {
+  background-color: #6D28D9;
+  color: #FFFFFF;
+  border-color: #6D28D9;
+}
+.btn-outline {
+  background-color: transparent;
+  color: #1565C0;
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  width: 160px;
+  height: 48px;
+  padding: 0 20px;
+}
+.btn-border-thick {
+  background-color: transparent;
+  color: #111827;
+  border: 4px solid #111827;
+  border-radius: 8px;
+  width: 160px;
+  height: 48px;
+  padding: 0 20px;
+}
+.btn-border-dashed {
+  background-color: transparent;
+  color: #1565C0;
+  border: 2px dashed #1565C0;
+  border-radius: 8px;
+  width: 160px;
+  height: 48px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+.btn-border-dotted {
+  background-color: transparent;
+  color: #1565C0;
+  border: 3px dotted #1565C0;
+  border-radius: 8px;
+  width: 160px;
+  height: 48px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+.btn-rounded {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 2px solid #1565C0;
+  border-radius: 12px;
+  width: 160px;
+  height: 48px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+.btn-pill {
+  background-color: #6D28D9;
+  color: #FFFFFF;
+  border: 2px solid #6D28D9;
+  border-radius: 999px;
+  width: 160px;
+  height: 48px;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+.btn-circle {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 2px solid #1565C0;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  font-size: 22px;
+  line-height: 1;
+  box-sizing: border-box;
+}
+.btn-small {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 6px;
+  width: 110px;
+  height: 36px;
+  padding: 0 12px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+.btn-large {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 2px solid #1565C0;
+  border-radius: 10px;
+  width: 200px;
+  height: 60px;
+  padding: 0 32px;
+  font-size: 18px;
+  box-sizing: border-box;
+}
+.btn-full {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  width: 100%;
+  height: 48px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+.btn-uppercase {
+  background-color: #1F2937;
+  color: #FFFFFF;
+  border: 1px solid #1F2937;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 14px/1.2 "Poppins", "Segoe UI", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+.btn-spaced {
+  background-color: #6D28D9;
+  color: #FFFFFF;
+  border: 1px solid #6D28D9;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 500 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  text-transform: none;
+  letter-spacing: 4px;
+  box-shadow: 0 3px 8px rgba(109, 40, 217, 0.35);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+.btn-bold {
+  background-color: #B91C1C;
+  color: #FFFFFF;
+  border: 1px solid #B91C1C;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 800 16px/1.2 "Poppins", "Segoe UI", sans-serif;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(185, 28, 28, 0.35);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+.btn-elegant {
+  background-color: #1F2937;
+  color: #F9FAFB;
+  border: 1px solid #1F2937;
+  border-radius: 4px;
+  padding: 12px 28px;
+  font: 400 16px/1.2 "Georgia", "Times New Roman", serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.3);
+}
+.btn-underline {
+  background-color: transparent;
+  color: #1565C0;
+  border: none;
+  border-radius: 0;
+  padding: 10px 6px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: underline;
+  text-decoration-color: #1565C0;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+  box-shadow: none;
+  text-shadow: 0 1px 1px rgba(21, 101, 192, 0.25);
+}
+
+.btn-underline:hover {
+  text-decoration-color: #6D28D9;
+}
+.btn-shadow-soft {
+  background-color: #FFFFFF;
+  color: #111827;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 500 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  text-transform: none;
+  letter-spacing: 0.3px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  text-shadow: none;
+}
+.btn-shadow-soft-repeat {
+  background-color: #e60000;
+  color: #111827;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 500 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  text-transform: none;
+  letter-spacing: 0.3px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  text-shadow: none;
+}
+.btn-shadow-strong {
+  background-color: #FACC15;
+  color: #111827;
+  border: 2px solid #111827;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 700 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 6px 6px 0 #111827;
+  text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.5);
+}
+.btn-relief {
+  background-color: #E5E7EB;
+  color: #1F2937;
+  border: 1px solid #9CA3AF;
+  border-radius: 10px;
+  padding: 12px 26px;
+  font: 700 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow:
+    0 6px 12px rgba(0, 0, 0, 0.25),
+    0 2px 3px rgba(0, 0, 0, 0.2),
+    inset 0 2px 2px rgba(255, 255, 255, 0.9),
+    inset 0 -3px 4px rgba(0, 0, 0, 0.15);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+.btn-text-glow:hover {
+  box-shadow: 0 0 20px rgba(103, 232, 249, 0.7);
+  text-shadow:
+    0 0 8px #67E8F9,
+    0 0 20px #67E8F9;
+}
+.btn-gradient-horizontal {
+  background: linear-gradient(to right, #1E3A8A, #6D28D9);
+  color: #FFFFFF;
+  border: 1px solid #1E3A8A;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.btn-gradient-vertical {
+  background: linear-gradient(to bottom, #064E3B, #0F766E);
+  color: #FFFFFF;
+  border: 1px solid #064E3B;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.btn-gradient-diagonal {
+  background: linear-gradient(135deg, #7F1D1D, #9A3412);
+  color: #FFFFFF;
+  border: 1px solid #7F1D1D;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.btn-gradient-three {
+  background: linear-gradient(to right, #1E3A8A, #6D28D9, #9D174D);
+  color: #FFFFFF;
+  border: 1px solid #6D28D9;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+.btn-gradient-sunset {
+  background: linear-gradient(to right, #7F1D1D, #9A3412, #B45309);
+  color: #FFFFFF;
+  border: 1px solid #9A3412;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+} 
+
+.btn-gradient-radial {
+  background: radial-gradient(circle, #115E59, #134E4A);
+  color: #FFFFFF;
+  border: 1px solid #134E4A;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.btn-gradient-ocean {
+  background: linear-gradient(to bottom, #075985, #065F46);
+  color: #FFFFFF;
+  border: 1px solid #075985;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.btn-gradient-pastel {
+  background: linear-gradient(to right, #FBCFE8, #DDD6FE);
+  color: #111827;
+  border: 1px solid #FBCFE8;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.btn-gradient-border {
+  background:
+    linear-gradient(#FFFFFF, #FFFFFF) padding-box,
+    linear-gradient(to right, #1565C0, #6D28D9) border-box;
+  color: #111827;
+  border: 3px solid transparent;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+
+/*aca empieza el 41*/
+.btn-gradient-hover {
+  background: linear-gradient(to right, #1E3A8A, #6D28D9);
+  background-size: 200% 100%;
+  background-position: left center;
+  color: #FFFFFF;
+  border: 1px solid #1E3A8A;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-position 0.4s ease;
+}
+
+.btn-gradient-hover:hover,
+.btn-gradient-hover:focus-visible {
+  background-position: right center;
+}
+
+.btn-gradient-hover:focus-visible {
+  outline: 2px solid #6D28D9;
+  outline-offset: 2px;
+}
+/*aca termina el 41*/
+
+/*aca empieza el 42*/
+.btn-hover-background {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-hover-background:hover,
+.btn-hover-background:focus-visible {
+  background-color: #0D47A1;
+  border-color: #0D47A1;
+}
+
+.btn-hover-background:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-hover-background:active {
+  background-color: #0B3C8C;
+  border-color: #0B3C8C;
+}
+
+.btn-hover-background:disabled {
+  background-color: #9CA3AF;
+  border-color: #9CA3AF;
+  color: #F3F4F6;
+  cursor: not-allowed;
+}
+/*aca termina el 42*/
+
+
+/*aca empieza el 43*/
+.btn-hover-border {
+  background-color: #FFFFFF;
+  color: #111827;
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.btn-hover-border:hover:not(:disabled),
+.btn-hover-border:focus-visible {
+  border-color: #6D28D9;
+}
+
+.btn-hover-border:focus-visible {
+  outline: 2px solid #6D28D9;
+  outline-offset: 2px;
+}
+
+.btn-hover-border:active:not(:disabled) {
+  border-color: #4C1D95;
+}
+
+.btn-hover-border:disabled {
+  border-color: #D1D5DB;
+  color: #9CA3AF;
+  cursor: not-allowed;
+}
+/*aca termina el 43*/
+
+/*aca empieza el 44*/
+
+.btn-hover-shadow {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(13, 71, 161, 0.25);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.btn-hover-shadow:hover:not(:disabled),
+.btn-hover-shadow:focus-visible {
+  box-shadow: 0 6px 14px rgba(13, 71, 161, 0.6);
+  transform: translateY(-2px);
+}
+
+.btn-hover-shadow:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-hover-shadow:active:not(:disabled) {
+  box-shadow: 0 1px 3px rgba(13, 71, 161, 0.5);
+  transform: translateY(0);
+}
+
+.btn-hover-shadow:disabled {
+  background-color: #9CA3AF;
+  border-color: #9CA3AF;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+/*aca termina el 44*/
+
+/*aca empieza el 45*/
+.btn-hover-underline {
+  background-color: #FFFFFF;
+  color: #1565C0;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 14px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  transition: text-decoration-color 0.3s ease, text-underline-offset 0.3s ease;
+}
+
+.btn-hover-underline:hover:not(:disabled),
+.btn-hover-underline:focus-visible {
+  text-decoration-color: #1565C0;
+  text-underline-offset: 8px;
+}
+
+.btn-hover-underline:focus-visible {
+  outline: 2px solid #1565C0;
+  outline-offset: 2px;
+}
+
+.btn-hover-underline:active:not(:disabled) {
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+.btn-hover-underline:disabled {
+  color: #9CA3AF;
+  text-decoration: none;
+  cursor: not-allowed;
+}
+/*aca termina el 45*/
+
+
+/*aca empieza el 46*/
+.btn-active {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-active:active:not(:disabled) {
+  background-color: #0D47A1;
+  border-color: #0D47A1;
+}
+
+.btn-active:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-active:disabled {
+  background-color: #9CA3AF;
+  border-color: #9CA3AF;
+  cursor: not-allowed;
+}
+/*aca termina el 46*/
+
+
+/*aca empieza el 47*/
+.btn-focus {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: outline-offset 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-focus:focus-visible {
+  outline: 4px solid #FACC15;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 4px #111827;
+}
+
+.btn-focus:active:not(:disabled) {
+  background-color: #0D47A1;
+  border-color: #0D47A1;
+}
+
+.btn-focus:disabled {
+  background-color: #9CA3AF;
+  border-color: #9CA3AF;
+  cursor: not-allowed;
+}
+/*aca termina el 47*/
+
+
+/*aca empieza el 48*/
+.btn-disabled {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-disabled:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+/*aca termina el 48*/
+
+/*aca empieza el 49*/
+.btn-transition-slow {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-color 1s ease, color 1s ease;
+}
+
+.btn-transition-slow:hover:not(:disabled),
+.btn-transition-slow:focus-visible {
+  background-color: #FACC15;
+  color: #111827;
+}
+
+.btn-transition-slow:focus-visible {
+  outline: 2px solid #111827;
+  outline-offset: 2px;
+}
+
+.btn-transition-slow:active:not(:disabled) {
+  background-color: #EAB308;
+}
+
+.btn-transition-slow:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-transition-slow {
+    transition: none;
+  }
+}
+/*aca termina el 49*/
+
+/*aca empieza el 50*/
+.btn-transition-stagger {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease 0s,
+    color 0.6s ease 0.3s;
+}
+
+.btn-transition-stagger:hover:not(:disabled),
+.btn-transition-stagger:focus-visible {
+  background-color: #FACC15;
+  color: #111827;
+}
+
+.btn-transition-stagger:focus-visible {
+  outline: 2px solid #111827;
+  outline-offset: 2px;
+}
+
+.btn-transition-stagger:active:not(:disabled) {
+  background-color: #EAB308;
+}
+
+.btn-transition-stagger:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-transition-stagger {
+    transition: none;
+  }
+}
+/*aca termina el 50*/
+
+/*aca empieza el 51*/
+.btn-grow {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.btn-grow:hover:not(:disabled),
+.btn-grow:focus-visible {
+  transform: scale(1.1);
+}
+
+.btn-grow:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-grow:active:not(:disabled) {
+  transform: scale(1.04);
+}
+
+.btn-grow:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-grow {
+    transition: none;
+  }
+}
+/*aca termina el 51*/
+
+/*aca empieza el 52*/
+.btn-shrink {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.btn-shrink:hover:not(:disabled),
+.btn-shrink:focus-visible {
+  transform: scale(0.95);
+}
+
+.btn-shrink:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-shrink:active:not(:disabled) {
+  transform: scale(0.9);
+}
+
+.btn-shrink:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-shrink {
+    transition: none;
+  }
+}
+/*aca termina el 52*/
+
+/*aca empieza el 53*/
+.btn-lift {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-lift:hover:not(:disabled),
+.btn-lift:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 14px rgba(0, 0, 0, 0.25);
+}
+
+.btn-lift:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-lift:active:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.btn-lift:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-lift {
+    transition: none;
+  }
+}
+/*aca termina el 53*/
+
+/*aca empieza el 54*/
+.btn-move-right {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.btn-move-right:hover:not(:disabled),
+.btn-move-right:focus-visible {
+  transform: translateX(8px);
+}
+
+.btn-move-right:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-move-right:active:not(:disabled) {
+  transform: translateX(4px);
+}
+
+.btn-move-right:disabled {
+  background-color: #E5E7EB;
+  color: #4c634b;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-move-right {
+    transition: none;
+  }
+}
+/*aca termina el 54*/
+
+/*aca empieza el 55*/
+.btn-rotate {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.btn-rotate:hover:not(:disabled),
+.btn-rotate:focus-visible {
+  transform: rotate(5deg);
+}
+
+.btn-rotate:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-rotate:active:not(:disabled) {
+  transform: rotate(2deg);
+}
+
+.btn-rotate:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-rotate {
+    transition: none;
+  }
+}
+/*aca termina el 55*/
+
+/*aca empieza el 56*/
+.btn-skew {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.btn-skew > span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.btn-skew:hover:not(:disabled),
+.btn-skew:focus-visible {
+  transform: skew(-10deg);
+}
+
+.btn-skew:hover:not(:disabled) > span,
+.btn-skew:focus-visible > span {
+  transform: skew(10deg);
+}
+
+.btn-skew:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-skew:active:not(:disabled) {
+  transform: skew(-5deg);
+}
+
+.btn-skew:active:not(:disabled) > span {
+  transform: skew(5deg);
+}
+
+.btn-skew:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-skew,
+  .btn-skew > span {
+    transition: none;
+  }
+}
+/*aca termina el 56*/
+
+/*aca empieza el 57*/
+.btn-press {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #0D47A1;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-press:hover:not(:disabled) {
+  background-color: #1259A8;
+}
+
+.btn-press:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 4px;
+}
+
+.btn-press:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #0D47A1;
+}
+
+.btn-press:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-press {
+    transition: none;
+  }
+}
+/*aca termina el 57*/
+
+/*aca empieza el 58*/
+.btn-perspective {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transform: perspective(500px) rotateX(0deg) rotateY(0deg);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-perspective:hover:not(:disabled),
+.btn-perspective:focus-visible {
+  transform: perspective(500px) rotateX(12deg) rotateY(-12deg);
+  box-shadow: 6px 8px 14px rgba(0, 0, 0, 0.3);
+}
+
+.btn-perspective:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 4px;
+}
+
+.btn-perspective:active:not(:disabled) {
+  transform: perspective(500px) rotateX(6deg) rotateY(-6deg) scale(0.97);
+  box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-perspective:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-perspective {
+    transition: none;
+  }
+}
+/*aca termina el 58*/
+
+/*aca empieza el 59*/
+.btn-icon-move {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+.btn-icon-move .icon {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.btn-icon-move:hover:not(:disabled) .icon,
+.btn-icon-move:focus-visible .icon {
+  transform: translateX(6px);
+}
+
+.btn-icon-move:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-icon-move:active:not(:disabled) .icon {
+  transform: translateX(3px);
+}
+
+.btn-icon-move:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-icon-move .icon {
+    transition: none;
+  }
+}
+/*aca termina el 59*/
+
+/*aca empieza el 60*/
+.btn-transform-combined {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-transform-combined:hover:not(:disabled),
+.btn-transform-combined:focus-visible {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 18px rgba(13, 71, 161, 0.4);
+}
+
+.btn-transform-combined:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 4px;
+}
+
+.btn-transform-combined:active:not(:disabled) {
+  transform: translateY(-1px) scale(1.02);
+  box-shadow: 0 3px 6px rgba(13, 71, 161, 0.3);
+}
+
+.btn-transform-combined:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-transform-combined {
+    transition: none;
+  }
+}
+/*aca termina el 60*/
+
+/*aca empieza el 61*/
+.btn-icon-left {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-icon-left svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.btn-icon-left:hover:not(:disabled),
+.btn-icon-left:focus-visible {
+  background-color: #0D47A1;
+  border-color: #0D47A1;
+}
+
+.btn-icon-left:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-icon-left:active:not(:disabled) {
+  background-color: #0B3C8C;
+  border-color: #0B3C8C;
+}
+
+.btn-icon-left:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-icon-left {
+    transition: none;
+  }
+}
+/*aca termina el 61*/
+
+/*aca empieza el 62*/
+.btn-icon-right {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-icon-right svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.btn-icon-right:hover:not(:disabled),
+.btn-icon-right:focus-visible {
+  background-color: #0D47A1;
+  border-color: #0D47A1;
+}
+
+.btn-icon-right:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-icon-right:active:not(:disabled) {
+  background-color: #0B3C8C;
+  border-color: #0B3C8C;
+}
+
+.btn-icon-right:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-icon-right {
+    transition: none;
+  }
+}
+/*aca termina el 62*/
+
+/*aca empieza el 63*/
+.btn-icon-only {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-icon-only svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.btn-icon-only:hover:not(:disabled),
+.btn-icon-only:focus-visible {
+  background-color: #0D47A1;
+  border-color: #0D47A1;
+}
+
+.btn-icon-only:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-icon-only:active:not(:disabled) {
+  background-color: #0B3C8C;
+  border-color: #0B3C8C;
+}
+
+.btn-icon-only:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-icon-only {
+    transition: none;
+  }
+}
+/*aca termina el 63*/
+
+/*aca empieza el 64*/
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: 1px solid #1565C0;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font: 600 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-download svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.btn-download:hover:not(:disabled),
+.btn-download:focus-visible {
+  background-color: #0D47A1;
+  border-color: #0D47A1;
+}
+
+.btn-download:hover:not(:disabled) svg,
+.btn-download:focus-visible svg {
+  transform: translateY(2px);
+}
+
+.btn-download:focus-visible {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+.btn-download:active:not(:disabled) {
+  background-color: #0B3C8C;
+  border-color: #0B3C8C;
+}
+
+.btn-download:disabled {
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-download,
+  .btn-download svg {
+    transition: none;
+  }
+}
+/*aca termina el 64*/
+
+/*aca empieza el 65*/
+.btn-image-background {
+  /* 👇 AQUÍ va el link de la imagen, dentro de url("...") */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmhXHQ7MhfaKVCzhuua9Cl2kYtxXnV4CdWPSVLlcK59kQBDuiDhJys7OZT&s=10");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #1F2937;
+  color: #FFFFFF;
+  border: 1px solid #000000;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+  padding: 0 28px;
+  box-sizing: border-box;
+  font: 700 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.btn-image-background:hover:not(:disabled),
+.btn-image-background:focus-visible {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+  transform: scale(1.03);
+}
+
+.btn-image-background:focus-visible {
+  outline: 2px solid #FACC15;
+  outline-offset: 2px;
+}
+
+.btn-image-background:disabled {
+  background-image: none;
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  text-shadow: none;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-image-background {
+    transition: none;
+  }
+}
+
+/*aca termina el 65*/
+
+/*aca empieza el 66*/
+.btn-image-overlay {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  isolation: isolate;
+  /* 👇 AQUÍ va el link directo de la imagen */
+  background-image: url("https://ssl.gstatic.com/onebox/media/sports/logos/optimized/i6-Yda76iPfeYEg4JcNbuw_96x96.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #1F2937;
+  color: #FFFFFF;
+  border: 1px solid #000000;
+  border-radius: 8px;
+  height: 100px;
+  padding: 0 28px;
+  box-sizing: border-box;
+  font: 700 15px/1.2 "Poppins", "Segoe UI", sans-serif;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Capa #000000 semitransparente sobre la imagen */
+.btn-image-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #000000;
+  opacity: 0.55;
+  z-index: -1;
+  transition: opacity 0.3s ease;
+}
+
+.btn-image-overlay:hover:not(:disabled),
+.btn-image-overlay:focus-visible {
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+}
+
+.btn-image-overlay:hover:not(:disabled)::before,
+.btn-image-overlay:focus-visible::before {
+  opacity: 0.4;
+}
+
+.btn-image-overlay:focus-visible {
+  outline: 2px solid #FACC15;
+  outline-offset: 2px;
+}
+
+.btn-image-overlay:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-image-overlay:disabled {
+  background-image: none;
+  background-color: #E5E7EB;
+  color: #4B5563;
+  border-color: #D1D5DB;
+  text-shadow: none;
+  cursor: not-allowed;
+}
+
+.btn-image-overlay:disabled::before {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-image-overlay,
+  .btn-image-overlay::before {
+    transition: none;
+  }
+}
+/*aca termina el 66*/
+
+/*aca empieza el 67*/
+/*aca termina el 67*/
+
+/*aca empieza el 68*/
+/*aca termina el 68*/
+
+/*aca empieza el 69*/
+/*aca termina el 69*/
+
+/*aca empieza el 70*/
+/*aca termina el 70*/
+
+
+/* ESPACIO PARA TUS ESTILOS: *}+{}{

@@ -1,155 +1,159 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi portafolio</title>
-</head><style>
-    body {
-        background-color: #800020;
-    }
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
 
-    table {
-        background-color: white;
-    }
-    </style>
+    <header class="encabezado">
+        <div class="perfil-texto">
+            <h1>Juan Pablo Medina Quiñones</h1>
+            <h2>Profesional en Neg. Inter. y Coder RIWI</h2>
+            <h3>Se tienen METAS, no sueños</h3>
+        </div>
+        <div class="perfil-foto">
+            <img src="img/19ava.jpeg" alt="Imagen 19">
+        </div>
+    </header>
 
+    <main class="contenedor">
 
-    <table border="1" width="700">
+        <section>
+            <h2>PERFIL PROFESIONAL</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>AÑO</th>
+                        <th>EXPERIENCIA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2018 - 2019</td>
+                        <td>Bartender</td>
+                    </tr>
+                    <tr>
+                        <td>2020 - 2022</td>
+                        <td>Jefe de Bodega</td>
+                    </tr>
+                    <tr>
+                        <td>2022</td>
+                        <td>C1 Inglés BLENDEX</td>
+                    </tr>
+                    <tr>
+                        <td>2026</td>
+                        <td>IUSH Neg. Internacionales y B2 English</td>
+                    </tr>
+                    <tr>
+                        <td>2026</td>
+                        <td>CODER RIWI</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-        <tr>
-            <th colspan="2">
-                <h1>Juan Pablo Medina Quiñones</h1>
-            </th>
-        </tr>
+        <section>
+            <h2>PROYECTOS RIWI</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>PROYECTO</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>HTML portafolios</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Creación de costos y entradas en APP</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Lenguaje mínimo de Git y ecosistema GitHub</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>DevTools</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>JavaScript - entendimiento del lenguaje</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Diagramas de flujo</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Visual Basic Studio</td>
+                    </tr>
+                </tbody>
+            </table>
 
-        <tr>
-            <td>
-                <h2>Profesional en Neg Inter y Coder RIWI</h2>
-                <h3>Se tienen METAS, no sueños</h3>
-                </td>
-                <td><img src="img/19ava.jpeg" alt="Imagen 19" width="500"></td>
-        </tr>
+            <div class="botones-extra">
+                <button type="button">Hola mundo apertura</button>
+                <button type="button">Adiós mundo contenido</button>
+                <button type="button">Hasta luego mundo cierre</button>
+            </div>
+        </section>
 
-        <tr>
-            <th colspan="2">PERFIL PROFESIONAL</th>
-        </tr>
+        <section>
+            <h2>Más trabajos y actividades</h2>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <p>Actividad del Nivelatorio de Riwi, dia 17 junio, la idea era crear nuestra hoja de vida haciendolo de manera empirica y con ayuda del Team Leader luego con ayudo de la IA demostrar de lo que era capaz.</p>
+                    <a href="https://juanmedina03-web.github.io/hoja-de-vida/" class="btn">Hoja de vida</a>
+                </article>
 
-        <tr>
-            <th>AÑO</th>
-            <th>EXPERIENCIA</th>
-        </tr>
+                <article class="tarjeta">
+                    <p>Actividad del Moodle de Rueda Libre, siguien las instrucciones de la semana 1 y 2 , crear un emprendimiento de bicicletas en la ciudad de Medellín.</p>
+                    <a href="https://juanmedina03-web.github.io/rueda_libre_oficial/" class="btn">Rueda Libre</a>
+                </article>
 
-        <tr>
-            <td>2018 - 2019</td>
-            <td>Bartender</td>
-        </tr>
+                <article class="tarjeta">
+                    <p>Actividad Grupal del Equipo Nebula donde la idea era hacer un sitio-web de eventos con HTML, CCS y un poco de Java Script. USER:admin PASS:eventos2026</p>
+                    <a href="https://juanmedina03-web.github.io/Plataforma-Eventos-Nebula/" class="btn">Nebula-eventos</a>
+                </article>
 
-        <tr>
-            <td>2020 - 2022</td>
-            <td>Jefe de Bodega</td>
-        </tr>
+                <article class="tarjeta">
+                    <p>Creación de sitio web de ejercicio de conocimientos previos sobre HTML</p>
+                    <a href="https://juanmedina03-web.github.io/CONFERENCIA/" class="btn">CONFERENCIA</a>
+                </article>
 
-        <tr>
-            <td>2022</td>
-            <td>C1 Inglés BLENDEX</td>
-        </tr>
+                <article class="tarjeta">
+                    <p>Actividad del moodle sobre Diagramas de flujo, la idea era crear un diagrama de flujo sobre diferentes casos</p>
+                    <a href="diagramas.html" class="btn">Diagramas de flujo</a>
+                </article>
 
-        <tr>
-            <td>2026</td>
-            <td>IUSH Neg. Internacionales y B2 English</td>
-        </tr>
+                <article class="tarjeta">
+                    <p>Trabajo hecho en IA de las preguntas de la semana 3, la idea era hacer un ejercicio de comparar 3 inteligencias artificiales con la misma pregunta ¿Que es un token de programacion? y el prompt usado para la creación del sitio web.</p>
+                    <a href="preguntas3IA.html" class="btn">Preguntas 3 IA</a>
+                </article>
 
-        <tr>
-            <td>2026</td>
-            <td>CODER RIWI</td>
-        </tr>
+                <article class="tarjeta">
+                    <p>TRABAJO hecho en IA por medio de lovable.dev</p>
+                    <a href="https://c8-nebula.github.io/RutinaGYM/" target="_blank" rel="noopener noreferrer" class="btn">Ver Rutina GYM</a>
+                </article>
 
-        <tr>
-            <th colspan="2">PROYECTOS RIWI</th>
-        </tr>
+                <article class="tarjeta">
+                    <p>Trabajo RIWI 3 cupos 8 estudiantes</p>
+                    <a href="pages/RIWI3CUPOS8ES.HTML" class="btn">Ver 3 Cupos 8 Estudiantes</a>
+                </article>
 
-        <tr>
-            <td>1</td>
-            <td>HTML portafolios</td>
-        </tr>
+                <article class="tarjeta">
+                    <p>Trabajo Rueda Libre Nocturna con Tailwind</p>
+                    <a href="https://juanmedina03-web.github.io/Nocturna/" class="btn">Rueda Libre Nocturna</a>
+                </article>
+            </div>
+        </section>
 
-        <tr>
-            <td>2</td>
-            <td>Creación de costos y entradas en APP</td>
-        </tr>
-
-        <tr>
-            <td>3</td>
-            <td>Lenguaje mínimo de Git y ecosistema GitHub</td>
-        </tr>
-
-        <tr>
-            <td>4</td>
-            <td>DevTools</td>
-        </tr>
-
-        <tr>
-            <td>5</td>
-            <td>JavaScript - entendimiento del lenguaje</td>
-        </tr>
-
-        <tr>
-            <td>6</td>
-            <td>Diagramas de flujo</td>
-        </tr>
-
-        <tr>
-            <td>7</td>
-            <td>Visual Basic Studio</td>
-        </tr>
-
-        <tr>
-            <td colspan="2">
-                
-                <button>Hola mundo apertura</button>
-
-                <button>Adiós mundo contenido</button>
-
-                <button>Hasta luego mundo cierre</button>
-            </td>
-        </tr>
-
-    </table>
-    
-   
-    <table border="10" align="left" style="width: 960px; table-layout: fixed;">
-        <h1 align="left" style="color: white;">Mi portafolio</h1>
-        <tr>
-            <td style="width: 25%;">Actividad del Nivelatorio de Riwi, dia 17 junio, la idea era crear nuestra hoja de vida haciendolo de manera empirica y con ayuda del Team Leader luego con ayudo de la IA demostrar de lo que era capaz.
-             <button type="button" onclick="window.location.href='https://juanmedina03-web.github.io/hoja-de-vida/'">Hoja de vida</button></td>
-            <td style="width: 25%;">Actividad del Moodle de Rueda Libre, siguien las instrucciones de la semana 1 y 2 , crear un emprendimiento de bicicletas en la ciudad de Medellín .
-             <button type="button" onclick="window.location.href='https://juanmedina03-web.github.io/rueda_libre_oficial/'">Rueda Libre</button></td>
-            <td style="width: 25%;">Actividad Grupal del Equipo Nebula donde la idea era hacer un sitio-web de eventos con HTML, CCS y un poco de Java Script. USER:admin PASS:eventos2026
-             <button type="button" onclick="window.location.href='https://juanmedina03-web.github.io/Plataforma-Eventos-Nebula/'">Nebula-eventos</button></td>
-            <td style="width: 25%;">Creación de sitio web de ejercicio de conocimientos previos sobre HTML
-             <button type="button" onclick="window.location.href='https://juanmedina03-web.github.io/CONFERENCIA/'">CONFERENCIA</button></td>
-    </table>
-    <table border="10" align="left" style="width: 960px;">
-        </tr>
-        <td style="width: 25%;">Actividad del moodle sobre Diagramas de flujo, la idea era crear un diagrama de flujo sobre diferentes casos
-         <button type="button" onclick="window.location.href='diagramas.html'">Diagramas de flujo</button></td>
-         <td style="width: 25%;">Trabajo hecho en IA de las preguntas de la semana 3, la idea era hacer un ejercicio de comparar 3 inteligencias artificiales con la misma pregunta ¿Que es un token de programacion? y el prompt usado para la creación del sitio web.
-          <button type="button" onclick="window.location.href='preguntas3IA.html'">Preguntas 3 IA</button></td>
-        </td>
-         
-        <td style="width: 25%;">TRABAJO hecho en IA por medio de lovable.dev 
-          <button onclick="window.open('https://c8-nebula.github.io/RutinaGYM/', '_blank')">
-            Ver Rutina GYM</button>
-
-        <td style="width: 25%;">Trabajo RIWI 3 cupos 8 estudiantes
-          <button type="button" onclick="window.location.href='pages/RIWI3CUPOS8ES.HTML'">Ver 3 Cupos 8 Estudiantes</button></td>
-
-         <td style="width: 25%;">Trabajo Rueda Libre Nocturna con Tailwind
-         <button type="button" onclick="window.location.href='https://juanmedina03-web.github.io/Nocturna/'">Rueda Libre Nocturna </button></td>
-        </tr>
-
-    </table>
+    </main>
 
 </body>
 </html>
